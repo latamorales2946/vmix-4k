@@ -75,3 +75,4 @@ Stream destinations, recording paths, and encoder preferences remain under Setti
 vMix is a trademark of StudioCoast Pty Ltd. Vmix 4K is an independent informational page and is not affiliated with, endorsed by, or sponsored by StudioCoast. Windows, Windows 10, and Windows 11 are trademarks of Microsoft Corporation.
 
 <!-- m:b17cef31a6 -->
+
